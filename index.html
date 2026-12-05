@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111315">
+  <meta name="description" content="ARCHIVO ZODIAC — THE CODE, una investigación criptográfica interactiva sobre el cifrado Z408. Caso AZ-001.">
+  <title>ARCHIVO ZODIAC — THE CODE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/motion.css">
+  <link rel="stylesheet" href="./assets/css/sections.css">
+  <link rel="stylesheet" href="./assets/css/lab.css">
+  <script defer src="./assets/data/case.js"></script>
+  <script defer src="./assets/data/documents.js"></script>
+  <script defer src="./assets/js/core/storage.js"></script>
+  <script defer src="./assets/js/core/store.js"></script>
+  <script defer src="./assets/js/core/progression.js"></script>
+  <script defer src="./assets/js/core/router.js"></script>
+  <script defer src="./assets/js/views/intro.js"></script>
+  <script defer src="./assets/js/views/ui.js"></script>
+  <script defer src="./assets/js/views/stage.js"></script>
+  <script defer src="./assets/js/views/index-view.js"></script>
+  <script defer src="./assets/js/views/open-case-view.js"></script>
+  <script defer src="./assets/js/views/documents-view.js"></script>
+  <script defer src="./assets/js/views/guided-investigation-view.js"></script>
+  <script defer src="./assets/js/views/notebook-view.js"></script>
+  <script defer src="./assets/js/views/section-view.js"></script>
+  <script defer src="./assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <section id="intro" class="intro-screen" aria-labelledby="intro-title">
+    <div class="intro-grid" aria-hidden="true"></div>
+    <div class="intro-content">
+      <p class="eyebrow intro-kicker">ARCHIVO ZODIAC PRESENTS</p>
+      <div class="intro-mark" aria-hidden="true"><span class="mark-ring"></span><span class="mark-cross">＋</span><span class="mark-core"></span></div>
+      <p class="intro-overline">CASE FILE <span>AZ—001</span></p>
+      <h1 id="intro-title">THE<br><span>CODE</span></h1>
+      <p class="intro-subtitle">A CRYPTOGRAPHIC INVESTIGATION</p>
+      <div class="intro-rule"><span></span><span></span></div>
+      <p class="intro-tagline">One case. One cipher. Every piece of evidence matters.</p>
+      <p class="intro-status"><span class="status-dot"></span> CASE AZ-001 · Z408 · SAN FRANCISCO 1969</p>
+      <button id="enter-button" class="button button-primary intro-enter" type="button">ACCEDER AL ARCHIVO <span aria-hidden="true">↗</span></button>
+      <p class="intro-skip-note">La secuencia puede saltarse en cualquier momento</p>
+    </div>
+    <div class="intro-footer"><span>RESEARCH DIVISION / DIGITAL FORENSICS</span><span>NO AUTOMATED NARRATION</span></div>
+    <button id="skip-intro" class="skip-intro" type="button">SALTAR INTRO <span aria-hidden="true">→</span></button>
+  </section>
+
+  <div id="app-shell" class="app-shell" hidden>
+    <header class="topbar">
+      <a class="brand" href="#index" aria-label="ARCHIVO ZODIAC, ir al INDEX">
+        <span class="brand-symbol" aria-hidden="true"><i></i><b></b></span>
+        <span class="brand-name">ARCHIVO <strong>ZODIAC</strong></span>
+      </a>
+      <div class="topbar-meta"><span class="live-indicator"></span><span>ARCHIVE SYSTEM</span><span class="meta-divider">/</span><span id="save-state">LOCAL SAVE READY</span></div>
+      <button id="mobile-menu" class="icon-button" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="top-navigation"><span></span><span></span></button>
+      <nav id="top-navigation" class="top-navigation" aria-label="Navegación principal">
+        <a href="#index" class="nav-link" data-nav="index">INDEX</a>
+        <button id="reset-progress" class="nav-reset" type="button">RESET LOCAL DATA</button>
+      </nav>
+    </header>
+    <nav class="section-nav" aria-label="Secciones de la investigación"><div id="section-nav-list" class="section-nav-list"></div><button type="button" id="notebook-toggle" class="nb-toggle" aria-expanded="false" aria-controls="notebook">CUADERNO <b>0</b></button></nav>
+
+    <main id="main" tabindex="-1">
+      <section id="index-view" class="index-view desk-view" aria-labelledby="index-title">
+        <div class="desk-heading">
+          <div class="desk-heading-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> ARCHIVE / CASE AZ—001</p>
+            <h2 id="index-title">THE <span>CODE</span></h2>
+            <p class="desk-lead">Una investigación interactiva del criptograma Z408.</p>
+          </div>
+          <aside class="case-stamp" aria-label="Identificador del expediente"><span>CASE IDENTIFIER</span><strong>AZ—001</strong><small>Z408 · 1969</small></aside>
+        </div>
+
+        <section class="desk-feature" aria-label="Expediente activo">
+          <div class="desk-feature-copy">
+            <p class="desk-overline">ACTIVE INVESTIGATION <span>·</span> SAN FRANCISCO, 1969</p>
+            <h3>408 símbolos.<br><em>Un mensaje por descifrar.</em></h3>
+            <p>Examina las fuentes, estudia los símbolos y construye tus propias correspondencias. Cada observación queda registrada en tu expediente.</p>
+            <a class="desk-primary" href="#open-the-case">CONTINUAR INVESTIGACIÓN <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="desk-feature-image">
+            <img src="./assets/documents/AZ-D-001_p3.jpg" alt="Reproducción documental de una parte del criptograma Z408" loading="eager">
+            <span class="image-caption">DOCUMENT AZ-D-001 / PAGE 3 <b>REPRODUCTION · PROVISIONAL</b></span>
+          </div>
+        </section>
+
+        <section class="desk-progress" aria-label="Progreso de investigación">
+          <div class="desk-progress-title"><span>YOUR CASE NOTES</span><strong id="progress-label">00 <small>/ 06 SECTIONS VISITED</small></strong></div>
+          <div class="progress-track" role="progressbar" aria-label="Secciones consultadas" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="progress-bar"><span id="progress-fill"></span></div>
+          <p id="progress-note">Tu avance se guarda en este dispositivo. Puedes volver a cualquier sección cuando quieras.</p>
+        </section>
+
+        <div class="desk-section-heading"><div><p class="eyebrow">CASE WORKSPACE</p><h3>EL EXPEDIENTE</h3></div><span>06 ÁREAS DE INVESTIGACIÓN</span></div>
+        <div id="section-grid" class="section-grid desk-section-grid" aria-live="polite"></div>
+        <footer class="index-footer">
+          <div><span class="footer-mark">AZ</span><p>ARCHIVO ZODIAC<br><small>TRANSMEDIA DOCUMENTARY PROJECT</small></p></div>
+          <p class="footer-disclaimer">La experiencia se basa en documentos y fuentes identificables. Los datos de prueba se distinguen de las reproducciones históricas. Descifrar el Z408 no demuestra la identidad de su autor.</p>
+          <span class="footer-version">THE CODE<br>BUILD 0.4.5</span>
+        </footer>
+      </section>
+      <section id="section-view" class="dossier-view" hidden aria-labelledby="dossier-title">
+        <button id="back-to-index" class="back-link" type="button">← VOLVER AL INDEX</button>
+        <div id="section-content" class="section-host"></div>
+      </section>
+    </main>
+    <div class="system-footer"><span>ARCHIVE ID / AZ-001</span><span>LOCAL STORAGE <b class="status-dot"></b></span><span>THE CODE / 0.4.5</span></div>
+  </div>
+  <aside id="notebook" class="notebook" aria-labelledby="nb-title" hidden></aside>
+  <noscript><div class="noscript">ARCHIVO ZODIAC requiere JavaScript habilitado para ejecutar la navegación y guardar el progreso local.</div></noscript>
+</body>
+</html>

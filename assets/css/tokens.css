@@ -1,0 +1,19 @@
+:root {
+  color-scheme: dark;
+  --obsidian: #111315;
+  --graphite: #1D2225;
+  --aged-paper: #D0B98D;
+  --evidence-amber: #C28B45;
+  --archive-red: #803F38;
+  --steel-grey: #8C9A9A;
+  --ink: #E5DED0;
+  --muted: #92918B;
+  --line: rgba(208,185,141,.19);
+  --line-strong: rgba(208,185,141,.38);
+  --font-display: "Bebas Neue", Impact, sans-serif;
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-ui: Inter, Arial, sans-serif;
+  --page-gutter: clamp(1.1rem, 5vw, 5.5rem);
+  --ease-out: cubic-bezier(.2,.75,.25,1);
+}
